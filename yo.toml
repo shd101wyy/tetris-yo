@@ -5,4 +5,4 @@ description = "Tetris written in Yo, rendered with raylib"
 license = "MIT"
 
 [dependencies]
-raylib-yo = { git = "https://github.com/shd101wyy/raylib-yo", version = "^0.0.8" }
+raylib-yo = { git = "https://github.com/shd101wyy/raylib-yo", version = "^0.0.9" }
