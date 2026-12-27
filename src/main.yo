@@ -1,4 +1,3 @@
-pragma(Pragma.AllowUnsafe);
 // Tetris — implemented in Yo using raylib bindings
 // Based on raylib classic tetris by Ramon Santamaria
 {

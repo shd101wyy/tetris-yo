@@ -3,8 +3,8 @@ version = 3
 
 [[package]]
 name = "raylib-yo"
-version = "0.0.9"
-source = "git+https://github.com/shd101wyy/raylib-yo#v0.0.9"
-commit = "2b5c7504cd48023f76cd5cee18c16a3984a77e67"
-integrity = "yo1-sha256-457ad3752edd4111dc559687b2e14f7f1eec812ee567515cd41f75cbf1ea1953"
-size = 140592
+version = "0.0.10"
+source = "git+https://github.com/shd101wyy/raylib-yo#v0.0.10"
+commit = "7cdf6fbd067e91dc8486804098e3b6a7cc0916e1"
+integrity = "yo1-sha256-ce8f48f410967c83c424a52c4e34ab1da094f6fdfc81f7da95760c5754e4ef4d"
+size = 140776
