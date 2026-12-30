@@ -71,7 +71,9 @@ jobs:
         run: yo build install_wasm
 
       - name: Prepare Pages artifact
-        run: cp yo-out/wasm32-unknown-emscripten/bin/tetris-yo-wasm.html yo-out/wasm32-unknown-emscripten/bin/index.html
+        run: |
+          cp yo-out/wasm32-unknown-emscripten/bin/tetris-yo-wasm.html yo-out/wasm32-unknown-emscripten/bin/index.html
+          cp LICENSE THIRD-PARTY-NOTICES.txt yo-out/wasm32-unknown-emscripten/bin/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
